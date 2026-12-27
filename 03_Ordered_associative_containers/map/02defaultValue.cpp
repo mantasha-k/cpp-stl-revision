@@ -1,5 +1,5 @@
 //default value for int/double/float is 0
-//for vector is empty vector
+//for vector it is empty vector
 #include <bits/stdc++.h>
 using namespace std;
 

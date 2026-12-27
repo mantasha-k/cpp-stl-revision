@@ -1,4 +1,5 @@
-//int implementatn by red black trees
+//internal implementatn by red black trees
+//sorted order me store
 #include <bits/stdc++.h>
 using namespace std;
 

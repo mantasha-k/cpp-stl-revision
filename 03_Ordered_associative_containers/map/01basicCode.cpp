@@ -1,4 +1,4 @@
-//stored and printed acc to sorted of keys(if keys are string then we call it lexicographical order)
+//stored and printed acc to sorted order of keys(if keys are string then we call it lexicographical order)
 
 //maps use red black trees for internal implementatn
 

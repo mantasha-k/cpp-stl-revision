@@ -1,6 +1,8 @@
-//int implementatn by hash table
+//internal implementatn by hash table
 
 //values cant be complex datatypes jiska hash fnc n defined ho
+
+//elements not stored in sorted order
 #include <bits/stdc++.h>
 using namespace std;
 

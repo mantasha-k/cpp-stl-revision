@@ -1,7 +1,7 @@
 /*
 1. iske jgh map< int, vector<string> > bhi use kr skte hain
 
-2. int implementatn by red black trees
+2. internal implementatn by red black trees
 
 3. it supports duplicate keys as well(unlike maps)
 
@@ -52,7 +52,7 @@ int main() {
     if(itr != mp.end())
         mp.erase(itr);
 
-     // Check if empty
+    // Check if empty
     cout << mp.empty() << endl;
     cout<<endl;
     
@@ -63,6 +63,7 @@ int main() {
 
     // Clear all elements
     mp.clear();
+    cout << mp.empty() << endl;
     
     return 0;
 }
